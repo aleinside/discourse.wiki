@@ -1,1 +1,1 @@
-Welcome to the core wiki!
+This is not the wiki you're looking for.
