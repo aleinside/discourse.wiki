@@ -20,7 +20,7 @@ password: **password**
 You can login via the blue "Log in" button in the upper-right hand corner of Discourse.
 
 <a id="two">
-## Access the Administrator / Change Things
+## Access the Administrative Console / Change Things
 
 The Discourse administrative console is accessed by adding **/admin** to your base URL. If you are using the default setup guide, the full URL to this will be:
 
