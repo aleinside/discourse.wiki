@@ -6,8 +6,9 @@
 2. [Change things now that I'm logged in as an admin?](#two)
 3. [Get Twitter logins working?](#three)
 4. [Get Facebook logins working?](#four)
-5. Get File Uploads working?
-6. Customize my forums with new CSS, logos, etc.
+5. [Create New Categories?](#five)
+6. Get File Uploads working?
+7. Customize my forums with new CSS, logos, etc.
 
 <a id="one">
 ## Login as an Admin
@@ -55,3 +56,13 @@ From here, you'll be able to access the six subsections of the Admin:
   **facebook_app_secret**
 
 3. Enter in your respective **id** and **secret** that is issued to you via developers.facebook.com. If you are unsure of what your id/secret is, or you have yet to obtain one, visit the [Facebook Developers :: Access Tokens and Types](https://developers.facebook.com/docs/concepts/login/access-tokens-and-types/) page for more information.
+
+<a id="five">
+## Creating New Categories / Tags
+
+Categories are the colored labels used to define topics of a shared interest in Discourse. You also may think of them like you do tags, and they are completely creatable / customizable:
+
+1. Log in to Discourse via an account that has [Administrative access](#one).
+2. Click the "Categories" button in the navigation along the top of the site.
+3. You should now see a "Create Category" button.
+4. Type the name of the Category and choose a [hexadecimal color](http://www.colorschemer.com/online.html) for it in the dialog that pops up.
