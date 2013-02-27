@@ -6,8 +6,9 @@
 2. [Modifier des paramètres une fois connecté ?](#two)
 3. [Mettre en place l'identification via Twitter ?](#three)
 4. [Mettre en place l'identification via Facebook ?](#four)
-5. Mettre en place l'upload de fichiers ?
-6. Personnaliser mon forum avec de nouveaux styles CSS, logos, etc.
+5. [Créer de nouvelles catégories ?](#five)
+6. Mettre en place l'upload de fichiers ?
+7. Personnaliser mon forum avec de nouveaux styles CSS, logos, etc.
 
 <a id="one">
 ## Se connecter en tant qu'administrateur
@@ -55,3 +56,13 @@ D'ici, vous pouvez accéder aux sections administratives suivantes :
   **facebook_app_secret**
 
 3. Renseignez-y l' **id** et le **secret** qui vous ont été donné via developers.facebook.com. Si vous n'êtes pas sûr de connaître votre id ou secret, ou ne les avez jamais encore obtenu, rendez-vous sur la page [Facebook Developers :: Access Tokens and Types](https://developers.facebook.com/docs/concepts/login/access-tokens-and-types/) pour plus d'informations.
+
+<a id="five">
+## Créer de nouvelles catégories/tags
+
+Les catégories sont des labels colorés utilisés pour définir les topics ayant un même centre d'intérêt dans Discourse. Ils peuvent également faire office de tags et sont entièrement personnalisable :
+
+1. Connectez-vous à Discourse en utilisant le compte qui dispose d'un [accès administrateur](#one).
+2. Cliquez sur le bouton "Catégories" dans la barre de navigation en haut du site.
+3. Cliquez sur le bouton "Créer une catégorie".
+4. Renseignez le nom de la catégorie que vous souhaitez créer et choisissez une [couleur hexadécimale](http://www.colorschemer.com/online.html) dans la pop up associée.
