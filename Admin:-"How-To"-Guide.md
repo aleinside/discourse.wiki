@@ -7,7 +7,7 @@
 3. [Get Twitter logins working?](#three)
 4. [Get Facebook logins working?](#four)
 5. [Create New Categories?](#five)
-6. Get File Uploads working?
+6. [Get File Uploads working?](#six)
 7. Customize my forums with new CSS, logos, etc.
 
 <a id="one">
@@ -66,3 +66,8 @@ Categories are the colored labels used to define topics of a shared interest in 
 2. Click the "Categories" button in the navigation along the top of the site.
 3. You should now see a "Create Category" button.
 4. Type the name of the Category and choose a [hexadecimal color](http://www.colorschemer.com/online.html) for it in the dialog that pops up.
+
+<a id="six">
+## File Uploads
+
+Discourse currently does not support file uploads, but this functionality is being built as we speak and should be available soon. We'll update this guide when it is ([Reference](http://meta.discourse.org/t/file-upload-support/2879/7)).
