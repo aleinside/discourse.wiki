@@ -8,7 +8,7 @@
 4. [Get Facebook logins working?](#four)
 5. [Create New Categories?](#five)
 6. [Get File Uploads working?](#six)
-7. Customize my forums with new CSS, logos, etc.
+7. [Customize my forums with new CSS, logos, etc.](#seven)
 
 <a id="one">
 ## Login as an Admin
@@ -71,3 +71,24 @@ Categories are the colored labels used to define topics of a shared interest in 
 ## File Uploads
 
 Discourse currently does not support file uploads, but this functionality is being built as we speak and should be available soon. We'll update this guide when it is ([Reference](http://meta.discourse.org/t/file-upload-support/2879/7)).
+
+<a id="seven">
+## Customize CSS / Header Logos
+
+1. For styles, access the [Administrative console](#two), and select "Customize".
+2. You'll see a list of styles down the left-hand column, and two subcategories: "Stylesheet" and "Header".
+3. Insert your custom styles as needed into the "Stylesheet" section, adhering to CSS conventions.
+4. Insert your custom header as needed into the "Header" section, using HTML.
+5. If you wish to have your styles and header take effect on the site, check the "Enable" checkbox, then click "Save". This is also known as "live reloading", which will cause your changes to take effect immediately.
+6. If you wish to preview your changes before saving them, click the "preview" link at the bottom of the screen. Your changes will be applied to the site as they are currently saved in the "Customize" panel. If you aren't happy with your changes and wish to revert, simply click the "Undo Preview" link.
+7. If you wish to have your styles override the default styles on the site, check the "Override Default" checkbox.
+
+### Header Logo Example
+
+Here is some example HTML that would go into the "Header" section within "Customize":
+
+```
+<div class='myheader' style='text-align:center;background-color:#CDCDCD'>
+<a href="/"><img src="http://dummyimage.com/1111x90/CDCDCD/000000.jpg&text=Placeholder+Custom+Header" width="1111px" height="90px" border="0" /></a>    
+</div>
+```
