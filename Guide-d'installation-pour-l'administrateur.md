@@ -7,8 +7,8 @@
 3. [Mettre en place l'identification via Twitter ?](#three)
 4. [Mettre en place l'identification via Facebook ?](#four)
 5. [Créer de nouvelles catégories ?](#five)
-6. Mettre en place l'upload de fichiers ?
-7. Personnaliser mon forum avec de nouveaux styles CSS, logos, etc.
+6. [Mettre en place l'upload de fichiers ?](#six)
+7. [Personnaliser mon forum avec de nouveaux styles CSS, logos, etc.](#seven)
 
 <a id="one">
 ## Se connecter en tant qu'administrateur
@@ -66,3 +66,29 @@ Les catégories sont des labels colorés utilisés pour définir les topics ayan
 2. Cliquez sur le bouton "Catégories" dans la barre de navigation en haut du site.
 3. Cliquez sur le bouton "Créer une catégorie".
 4. Renseignez le nom de la catégorie que vous souhaitez créer et choisissez une [couleur hexadécimale](http://www.colorschemer.com/online.html) dans la pop up associée.
+
+<a id="six">
+## L'upload de fichiers
+
+Discourse ne permet pas encore l'upload de fichiers. Cependant, cette fonctionnalité est en train d'être développée et sera disponible très bientôt. Nous mettrons alors à jour ce guide ([Reference](http://meta.discourse.org/t/file-upload-support/2879/7)).
+
+<a id="seven">
+## Styles CSS & En-tête personnalisés
+
+1. Pour personnaliser les styles de votre Discourse, vous devez vous rendre dans la [console d'administration](#two) puis cliquer sur "Personnaliser".
+2. L'écran est composé de 2 parties : une liste de styles dans la colonne de gauche et un éditeur permettant de modifier les styles "CSS" et "l'En-tête" sur la droite.
+3. Insérez vos styles CSS personnalisés dans la section "CSS" (veillez à respecter les conventions CSS).
+4. Insérez votre code HTML afin de personnaliser votre en-tête dans la section du même nom.
+5. Si vous voulez que vos modifications prennent effet immédiatement sur votre site, cochez la case "Activer" et cliquez ensuite sur le bouton "Sauvegarder".
+6. Si vous souhaitez prévisualiser vos modifications avant de les sauvegarder, cliquez sur le bouton "Prévisualiser" en bas de l'écran. Une nouvelle fenêtre s'ouvrira dans laquelle vous pourrez voir les modifications que vous aurez sauvegardées.
+7. Si vous souhaitez surcharger les styles du site par défaut, veillez à cocher la case "Surcharger les styles par défaut".
+
+### Exemple de logo d'en-tête
+
+Voici un exemple de code HTML que vous pouvez insérer dans la section "En-tête" :
+
+```
+<div class='myheader' style='text-align:center;background-color:#CDCDCD'>
+<a href="/"><img src="http://dummyimage.com/1111x90/CDCDCD/000000.jpg&text=Mon+Logo" width="1111px" height="90px" border="0" /></a>    
+</div>
+```
