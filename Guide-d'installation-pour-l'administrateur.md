@@ -13,12 +13,28 @@
 <a id="one">
 ## Se connecter en tant qu'administrateur
 
+### Travailler avec les données fictives
+
 Un compte administrateur est créé lors de l'installation par défaut de Discourse :
 
 Nom d'utilisateur : **eviltrout**  
 Mot de passe : **password**
 
 Vous pouvez vous connecter via le bouton bleu "Se connecter", en haut à droite de Discourse.
+
+### Démarrer à partir de zéro (base de donnée vide)
+
+Si vous choisissez d'installer Discourse avec une base de données vide, vous aurez besoin de créer un premier compte administrateur avant de pouvoir vous connecter. Vous pouvez le créer en exécutant ce script :
+
+```
+bundle exec rails c
+User
+u = User.where(username: 'xyz').first
+u.admin = true
+u.save()
+```
+
+Remplacez simplement `xyz` par le nom d'utilisateur que vous souhaitez utiliser pour le compte administrateur.  Discourse vous demandera de changer votre mot de passe lors de votre première connexion.
 
 <a id="two">
 ## Modifier des paramètres une fois connecté
