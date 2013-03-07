@@ -13,12 +13,28 @@
 <a id="one">
 ## Login as an Admin
 
+### Working With Seed Data
+
 The default installation of Discourse comes with a pre-built admin account:
 
 username: **eviltrout**  
 password: **password**
 
 You can login via the blue "Log in" button in the upper-right hand corner of Discourse.
+
+### Starting From Scratch (Empty Database)
+
+If you choose to setup Discourse with a clean, empty database, you will want to first create an admin user before you attempt to log in. You do this by executing this script at the shell:
+
+```
+bundle exec rails c
+User
+u = User.where(username: 'xyz').first
+u.admin = true
+u.save()
+```
+
+Simply replace `xyz` with the username you wish to use as the administrative account. Discourse will then ask you to change your password upon initial login.
 
 <a id="two">
 ## Access the Administrative Console / Change Things
