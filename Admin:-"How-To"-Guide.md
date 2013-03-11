@@ -28,7 +28,6 @@ If you choose to setup Discourse with a clean, empty database, you will want to 
 
 ```
 bundle exec rails c
-User
 u = User.where(username: 'xyz').first
 email_token = u.email_tokens.create(email: u.email)  
 EmailToken.confirm(email_token.token)  
