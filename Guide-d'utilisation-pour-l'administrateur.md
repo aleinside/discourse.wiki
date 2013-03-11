@@ -1,4 +1,4 @@
-# Guide d'installation pour l'administrateur
+# Guide d'utilisation pour l'administrateur
 
 ## Comment...
 
@@ -28,8 +28,9 @@ Si vous choisissez d'installer Discourse avec une base de données vide, vous au
 
 ```
 bundle exec rails c
-User
 u = User.where(username: 'xyz').first
+email_token = u.email_tokens.create(email: u.email)  
+EmailToken.confirm(email_token.token)  
 u.admin = true
 u.save()
 ```
@@ -76,7 +77,7 @@ D'ici, vous pouvez accéder aux sections administratives suivantes :
 <a id="five">
 ## Créer de nouvelles catégories/tags
 
-Les catégories sont des labels colorés utilisés pour définir les topics ayant un même centre d'intérêt dans Discourse. Ils peuvent également faire office de tags et sont entièrement personnalisable :
+Les catégories sont des labels colorés utilisés pour définir les discussions ayant un même centre d'intérêt dans Discourse. Ils peuvent également faire office de tags et sont entièrement personnalisable :
 
 1. Connectez-vous à Discourse en utilisant le compte qui dispose d'un [accès administrateur](#one).
 2. Cliquez sur le bouton "Catégories" dans la barre de navigation en haut du site.
