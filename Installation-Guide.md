@@ -1,7 +1,9 @@
 # The Complete Installation Guide for Discourse
 
 1. Choosing How to Install
+
 1a. Setting Up Via VM
+
 1b. Setting Up From Scratch
 
 2. Enabling Discourse's Services
@@ -14,8 +16,11 @@ Beginners with little-to-no experience with Ruby and who want to play with Disco
 ### Setting up via VM
 
 a. Installing VirtualBox
+
 b. Installing Vagrant
+
 c. Getting the Code
+
 d. Starting the Server
 
 ### Setting up From Scratch
@@ -25,9 +30,11 @@ a. Installing Ruby 1.9.3+
 i) Changing Ruby's configuration for optimal performance
 
 1. Changing the GC.
+
 2. Opting to use tcmalloc.
 
 b. Installing PostgreSQL 9.1+
+
 c. Installing Redis 2.6+
 
 ## Enabling Discourse's Services
