@@ -65,7 +65,7 @@ Discourse relies heavily on emails to notify folks about conversations happening
 
 Make sure you set your company name and domain variables for the [Terms of Service](/tos), which is a creative commons document.
 
-You'll also need to decide some important legal stuff about what happens to content that users submit to your forum:
+You'll also need to make an important legal decision about the content users post on your forum:
 
 > Your users will always retain copyright on their posts, and will always grant the forum owner enough rights to include their content on the forum.
 > 
