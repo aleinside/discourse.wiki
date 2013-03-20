@@ -4,8 +4,8 @@ You are now the proud owner of your very own Civilized Discourse Construction Ki
 
 The production seed data for Discourse forums comes with this topic (obviously!) and a pre-built admin account:
 
-username: **`forumadmin`**  
-password: **`password`**
+> username: `forumadmin`  
+> password: `password`
 
 You can login via the blue "Log in" button in the upper-right hand corner of Discourse.
 
