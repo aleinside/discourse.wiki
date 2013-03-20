@@ -1,0 +1,101 @@
+You are now the proud owner of your very own Civilized Discourse Construction Kit. Congratulations! As a new forum admin admin, here's a quick start guide to get you going:
+
+### Login as an Admin<p>
+
+The production seed data for Discourse forums comes with this topic (obviously!) and a pre-built admin account:
+
+username: **forumadmin**  
+password: **password**
+
+You can login via the blue "Log in" button in the upper-right hand corner of Discourse.
+
+Needless to say, do NOT forget to change the password on that account.
+
+### Access the Admin Console<p>
+
+To access the Discourse admin console, add **/admin** to the base URL, like so:
+
+### [/admin](/admin)<p></p>
+
+From here, you'll be able to access the Admin functions, all of which are very important, so do check them out: site settings, users, email, flags, and customize.
+
+### Enable Twitter Logins<p>
+
+1. From the Administrative console above, enter **Site Settings**.
+2. Scroll down to the two text fields named:
+
+  **twitter_consumer_key**  
+  **twitter_consumer_secret**
+
+3. Enter in your respective **key** and **secret** that is issued to you via dev.twitter.com. If you are unsure of what your key/secret is, or you have yet to obtain one, visit the Twitter Dev API FAQ on [how to obtain these keys](https://dev.twitter.com/docs/faq#7447).
+
+### Enable Facebook Logins<p>
+
+1. From the Administrative console above, enter **Site Settings**.
+2. Scroll down to the two text fields named:
+
+  **facebook_app_id**  
+  **facebook_app_secret**
+
+3. Enter in your respective **id** and **secret** that is issued to you via developers.facebook.com. If you are unsure of what your id/secret is, or you have yet to obtain one, visit the [Facebook Developers :: Access Tokens and Types](https://developers.facebook.com/docs/concepts/login/access-tokens-and-types/) page for more information.
+
+### Creating New Categories<p>
+
+You will get one new category by default, meta. [Check it out! It's important](/category/meta). But you may want more.
+
+Categories are the **colored labels** used to organize groups of topics in Discourse, and they are completely customizable:
+
+1. Log in to Discourse via an account that has Administrative access.
+2. Click the "Categories" button in the navigation along the top of the site.
+3. You should now see a "Create Category" button.
+4. Select a name and set of colors for the category for it in the dialog that pops up.
+5. Write a paragraph describing what the category is about in the first post of the Category Definition Topic associated with that category. It'll be pinned to the top of the category, and used in a bunch of places.
+
+### File and Image Uploads<p>
+
+Image uploads should work fine out of the box, stored locally, though you can configure it so that images users upload go to Amazon S3.
+
+Discourse currently does not support arbitrary file uploads, but this functionality is being built as we speak and should be available soon. We'll update this guide when it is ([Reference](http://meta.discourse.org/t/file-upload-support/2879/7)).
+
+### Test Email Sending<p>
+
+Discourse relies heavily on emails to notify folks about conversations happening on the forum. Visit [the admin email logs](/admin/email_logs), then enter an email address in the "email address to test" field and click <kbd>send test email</kbd>. Did it work? Great! If not, your users may not be getting any email notifications.
+
+### Customize CSS / Header Logos<p>
+
+1. Access the Administrative console, and select "Customize".
+
+2. You'll see a list of styles down the left-hand column, and two subcategories: "Stylesheet" and "Header".
+
+  - Insert your custom CSS styles into the "Stylesheet" section.
+
+  - Insert your custom HTML header into the "Header" section.
+
+3. **Enable:** If you wish to have your styles and header take effect on the site, check the "Enable" checkbox, then click "Save". This is also known as "live reloading", which will cause your changes to take effect immediately.
+
+4. **Preview:** If you wish to preview your changes before saving them, click the "preview" link at the bottom of the screen. Your changes will be applied to the site as they are currently saved in the "Customize" panel. If you aren't happy with your changes and wish to revert, simply click the "Undo Preview" link.
+
+5. **Override:** If you wish to have your styles override the default styles on the site, check the "Override Default" checkbox.
+
+Here is some example HTML that would go into the "Header" section within "Customize":
+
+```
+<div class='myheader' style='text-align:center;background-color:#CDCDCD'>
+<a href="/"><img src="http://dummyimage.com/1111x90/CDCDCD/000000.jpg&text=Placeholder+Custom+Header" width="1111px" height="90px" border="0" /></a>    
+</div>
+```
+
+### Ruby and Rails Performance Tweaks<p>
+
+- Be sure you have at least 1 GB of memory for your Discourse server. You might be able to squeak by with less, but we don't recommend it, unless you are an expert.
+
+- We strongly advise setting `RUBY_GC_MALLOC_LIMIT` to something much higher than the default for optimal performance. See [this meta.discourse topic for more details][1]. 
+
+### Need more Help?<p>
+
+This guide is a work in progress and we will be continually improving it with your feedback.
+
+For more assistance on configuring and running your Discourse forum, see [the support category on meta.discourse.org]().
+
+[1]: http://meta.discourse.org/t/tuning-ruby-and-rails-for-discourse/4126
+[2]: http://meta.discourse.org/category/support
