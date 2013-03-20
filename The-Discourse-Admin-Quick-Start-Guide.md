@@ -71,9 +71,9 @@ You'll also need to decide some important legal stuff about what happens to cont
 > 
 > Who is allowed to republish the content posted on this forum?
 > 
-> :white_circle: Only the author  
-> :white_circle: Author and the owner of this forum  
-> :radio_button: Anybody
+> - Only the author  
+> - Author and the owner of this forum  
+> - Anybody
 
 Please see our [admin User Content Licensing](/admin/user-content-licensing) page for a brief form that will let you cut and paste your decision into section #3 of the [Terms of Service](/tos).
 
