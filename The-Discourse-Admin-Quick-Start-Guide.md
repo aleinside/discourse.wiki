@@ -4,8 +4,8 @@ You are now the proud owner of your very own Civilized Discourse Construction Ki
 
 The production seed data for Discourse forums comes with this topic (obviously!) and a pre-built admin account:
 
-username: **forumadmin**  
-password: **password**
+username: **`forumadmin`**  
+password: **`password`**
 
 You can login via the blue "Log in" button in the upper-right hand corner of Discourse.
 
@@ -13,7 +13,7 @@ Needless to say, do NOT forget to change the password on that account.
 
 ### Access the Admin Console<p>
 
-To access the Discourse admin console, add **/admin** to the base URL, like so:
+To access the Discourse admin console, add `/admin` to the base URL, like so:
 
 ### [/admin](/admin)<p></p>
 
@@ -24,8 +24,8 @@ From here, you'll be able to access the Admin functions, all of which are very i
 1. From the Administrative console above, enter **Site Settings**.
 2. Scroll down to the two text fields named:
 
-  **twitter_consumer_key**  
-  **twitter_consumer_secret**
+  `twitter_consumer_key`  
+  `twitter_consumer_secret`  
 
 3. Enter in your respective **key** and **secret** that is issued to you via dev.twitter.com. If you are unsure of what your key/secret is, or you have yet to obtain one, visit the Twitter Dev API FAQ on [how to obtain these keys](https://dev.twitter.com/docs/faq#7447).
 
@@ -34,8 +34,8 @@ From here, you'll be able to access the Admin functions, all of which are very i
 1. From the Administrative console above, enter **Site Settings**.
 2. Scroll down to the two text fields named:
 
-  **facebook_app_id**  
-  **facebook_app_secret**
+  `facebook_app_id`  
+  `facebook_app_secret`  
 
 3. Enter in your respective **id** and **secret** that is issued to you via developers.facebook.com. If you are unsure of what your id/secret is, or you have yet to obtain one, visit the [Facebook Developers :: Access Tokens and Types](https://developers.facebook.com/docs/concepts/login/access-tokens-and-types/) page for more information.
 
