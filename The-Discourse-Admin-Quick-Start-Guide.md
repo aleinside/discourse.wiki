@@ -61,6 +61,22 @@ Discourse currently does not support arbitrary file uploads, but this functional
 
 Discourse relies heavily on emails to notify folks about conversations happening on the forum. Visit [the admin email logs](/admin/email_logs), then enter an email address in the "email address to test" field and click <kbd>send test email</kbd>. Did it work? Great! If not, your users may not be getting any email notifications.
 
+### Set your Terms of Service and User Content Licensing<p>
+
+Make sure you set your company name and domain variables for the [Terms of Service](/tos), which is a creative commons document.
+
+You'll also need to decide some important legal stuff about what happens to content that users submit to your forum:
+
+> Your users will always retain copyright on their posts, and will always grant the forum owner enough rights to include their content on the forum.
+> 
+> Who is allowed to republish the content posted on this forum?
+> 
+> :white_circle: Only the author  
+> :white_circle: Author and the owner of this forum  
+> :radio_button: Anybody
+
+Please see our [admin User Content Licensing](/admin/user-content-licensing) page for a brief form that will let you cut and paste your decision into section #3 of the [Terms of Service](/tos).
+
 ### Customize CSS / Header Logos<p>
 
 1. Access the Administrative console, and select "Customize".
