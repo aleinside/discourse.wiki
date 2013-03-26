@@ -41,7 +41,7 @@ From here, you'll be able to access the Admin functions, all of which are very i
 
 ### Creating New Categories<p>
 
-You will get one new category by default, meta. Check it out! It's important. But you may want more.
+You will get one new category by default, meta. [Check it out! It's important.](http://meta.discourse.org/category/meta) But you may want more.
 
 Categories are the **colored labels** used to organize groups of topics in Discourse, and they are completely customizable:
 
