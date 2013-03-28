@@ -111,7 +111,7 @@ Here is some example HTML that would go into the "Header" section within "Custom
 
 This guide is a work in progress and we will be continually improving it with your feedback.
 
-For more assistance on configuring and running your Discourse forum, see [the support category on meta.discourse.org]().
+For more assistance on configuring and running your Discourse forum, see [the support category](http://meta.discourse.org/category/support) or [the hosting category](http://meta.discourse.org/category/hosting) on meta.discourse.org.
 
 [1]: http://meta.discourse.org/t/tuning-ruby-and-rails-for-discourse/4126
 [2]: http://meta.discourse.org/category/support
