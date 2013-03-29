@@ -28,6 +28,7 @@ From here, you'll be able to access the Admin functions, all of which are very i
   `twitter_consumer_secret`  
 
 3. Enter in your respective **key** and **secret** that is issued to you via dev.twitter.com. If you are unsure of what your key/secret is, or you have yet to obtain one, visit the Twitter Dev API FAQ on [how to obtain these keys](https://dev.twitter.com/docs/faq#7447).
+4. In the Twitter settings, the callback url must use the path `/auth/twitter/callback` at your domain. e.g., `http://discuss.example.com/auth/twitter/callback`
 
 ### Enable Facebook Logins<p>
 
