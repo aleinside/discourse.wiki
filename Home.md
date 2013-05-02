@@ -1,3 +1,1 @@
-This is not the wiki you're looking for.
-
-_Unless, of course, you want to find this empty page._
+[The Discourse Admin Quick Start Guide](https://github.com/discourse/discourse/wiki/The-Discourse-Admin-Quick-Start-Guide)
