@@ -17,7 +17,7 @@ To access the Discourse admin console, add `/admin` to the base URL, like so:
 
 ### [/admin](/admin)<p></p>
 
-From here, you'll be able to access the Admin functions, all of which are very important, so do check them out: site settings, users, email, flags, and customize.
+From here, you'll be able to access the Admin functions, all of which are very important, so do check each one out.
 
 ### Enable Twitter Logins<p>
 
@@ -95,9 +95,7 @@ Please see our [admin User Content Licensing](/admin/user-content-licensing) pag
 1. Access the Administrative console, and select "Customize".
 
 2. You'll see a list of styles down the left-hand column, and two subcategories: "Stylesheet" and "Header".
-
   - Insert your custom CSS styles into the "Stylesheet" section.
-
   - Insert your custom HTML header into the "Header" section.
 
 3. **Enable:** If you wish to have your styles and header take effect on the site, check the "Enable" checkbox, then click "Save". This is also known as "live reloading", which will cause your changes to take effect immediately.
@@ -113,6 +111,21 @@ Here is some example HTML that would go into the "Header" section within "Custom
 <a href="/"><img src="http://dummyimage.com/1111x90/CDCDCD/000000.jpg&text=Placeholder+Custom+Header" width="1111px" height="90px" border="0" /></a>    
 </div>
 ```
+
+### Write a welcome topic and pin it
+
+What is this forum for? Who should visit? Write a **brief introductory topic for your forum** that explains what the heck is going on here, so new users who find your forum will have some idea what they're getting into, and what the purpose of your forum is. 
+
+- Don't write a novel because nobody will read it. What is the "elevator pitch" for your forum? How would you describe this forum to a stranger on an elevator when you have about 1 minute to talk?
+- do *not* give this topic a category!
+- after creating the topic, click the wrench icon in the upper right to get the staff menu for the topic
+- select Pin Topic
+
+You should know that pinning topics works a little differently in Discourse than other forums. 
+
+- Users can clear pins on topics once they have read them, so they don't stay pinned forever for everyone
+- Pinned topics with a category will only "stick" to the top of their category
+- Pinned topics with no category are pinned to the top of all topic lists
 
 ### Ruby and Rails Performance Tweaks<p>
 
