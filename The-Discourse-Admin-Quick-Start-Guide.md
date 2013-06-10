@@ -60,19 +60,21 @@ Categories are the **colored labels** used to organize groups of topics in Disco
 
 1. Log in to Discourse via an account that has Administrative access.
 2. Click the "Categories" button in the navigation along the top of the site.
-3. You should now see a "Create Category" button.
+3. You should now see a "Create Category" button at the top.
 4. Select a name and set of colors for the category for it in the dialog that pops up.
 5. Write a paragraph describing what the category is about in the first post of the Category Definition Topic associated with that category. It'll be pinned to the top of the category, and used in a bunch of places.
 
 ### File and Image Uploads<p>
 
-Image uploads should work fine out of the box, stored locally, though you can configure it so that images users upload go to Amazon S3.
+Image uploads should work fine out of the box, stored locally, though you can configure it so that images users upload go to Amazon S3 by [following this howto.](http://meta.discourse.org/t/how-to-set-up-image-uploads-to-s3/7229?u=codinghorror).
 
-Discourse currently does not support arbitrary file uploads, but this functionality is being built as we speak and should be available soon. We'll update this guide when it is ([Reference](http://meta.discourse.org/t/file-upload-support/2879/7)).
+Discourse currently does not support arbitrary file uploads, but this functionality is planned.
 
 ### Test Email Sending<p>
 
-Discourse relies heavily on emails to notify folks about conversations happening on the forum. Visit [the admin email logs](/admin/email_logs), then enter an email address in the "email address to test" field and click <kbd>send test email</kbd>. Did it work? Great! If not, your users may not be getting any email notifications.
+Discourse relies heavily on emails to notify folks about conversations happening on the forum. Visit [the admin email logs](/admin/email_logs), then enter an email address in the "email address to test" field and click <kbd>send test email</kbd>. Did it work? Great! **Read this test email closely**, it has critical email deliverability tips. If you didn't get the test email, your users may not be getting any email notifications, either.
+
+Also, achieving proper email deliverability can be hard. We strongly recommend something like [Mandrill](http://mandrill.com), which solves all this for you with virtually no effort, and has a generous free plan that works fine for small forums.
 
 ### Set your Terms of Service and User Content Licensing<p>
 
