@@ -1,1 +1,1 @@
-The information on **Contributing to the Discourse Project** can be found in the [CONTRIBUTING.MD](https://github.com/discourse/discourse/blob/master/docs/CONTRIBUTING.md) doc.
+The information on **Contributing to the Discourse Project** can be found in the [CONTRIBUTING.MD](https://github.com/discourse/discourse/blob/master/CONTRIBUTING.md) doc.
