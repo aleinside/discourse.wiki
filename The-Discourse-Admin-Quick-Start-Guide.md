@@ -1,25 +1,31 @@
 You are now the proud owner of your very own Civilized Discourse Construction Kit. Congratulations! As a new forum admin, here's a quick start guide to get you going:
 
-### Login as an Admin<p>
-
-The production seed data for Discourse forums comes with this topic (obviously!) and a pre-built admin account:
-
-> username: `forumadmin`  
-> password: `password`
+### Login as an Admin
 
 You can login via the blue "Log in" button in the upper-right hand corner of Discourse.
 
-Needless to say, do NOT forget to change the password on that account.
+Not an admin? If you used the [official install guide](https://github.com/discourse/discourse/blob/master/docs/INSTALL-ubuntu.md) you can use the following commands (taken from that guide) to elevate your account privileges:
+
+    # Run these commands as the discourse user
+    cd ~/discourse
+    RAILS_ENV=production bundle exec rails c
+
+    # (in rails console)
+    > me = User.find_by_username_or_email('myemailaddress@me.com')[0]
+    > me.activate #use this in case you haven't configured your mail server and therefore can't receive the activation mail.
+    > me.admin = true
+    > me.save
+
 
 ### Access the Admin Console<p>
 
 To access the Discourse admin console, add `/admin` to the base URL, like so:
 
-### [/admin](/admin)<p></p>
+### http://discourse.example.com/admin
 
 From here, you'll be able to access the Admin functions, all of which are very important, so do check each one out.
 
-### Enable Twitter Logins<p>
+### Enable Twitter Logins
 
 1. From the Administrative console above, enter **Site Settings**.
 2. Scroll down to the two text fields named:
@@ -30,7 +36,7 @@ From here, you'll be able to access the Admin functions, all of which are very i
 3. Enter in your respective **key** and **secret** that is issued to you via dev.twitter.com. If you are unsure of what your key/secret is, or you have yet to obtain one, visit the Twitter Dev API FAQ on [how to obtain these keys](https://dev.twitter.com/docs/faq#7447).
 4. In the Twitter settings, the callback url must use the path `/auth/twitter/callback` at your domain. e.g., `http://discuss.example.com/auth/twitter/callback`
 
-### Enable Facebook Logins<p>
+### Enable Facebook Logins
 
 1. From the Administrative console above, enter **Site Settings**.
 2. Scroll down to the two text fields named:
@@ -64,19 +70,19 @@ Categories are the **colored labels** used to organize groups of topics in Disco
 4. Select a name and set of colors for the category for it in the dialog that pops up.
 5. Write a paragraph describing what the category is about in the first post of the Category Definition Topic associated with that category. It'll be pinned to the top of the category, and used in a bunch of places.
 
-### File and Image Uploads<p>
+### File and Image Uploads
 
 Image uploads should work fine out of the box, stored locally, though you can configure it so that images users upload go to Amazon S3 by [following this howto.](http://meta.discourse.org/t/how-to-set-up-image-uploads-to-s3/7229?u=codinghorror).
 
 Discourse currently does not support arbitrary file uploads, but this functionality is planned.
 
-### Test Email Sending<p>
+### Test Email Sending
 
 Discourse relies heavily on emails to notify folks about conversations happening on the forum. Visit [the admin email logs](/admin/email_logs), then enter an email address in the "email address to test" field and click <kbd>send test email</kbd>. Did it work? Great! **Read this test email closely**, it has critical email deliverability tips. If you didn't get the test email, your users may not be getting any email notifications, either.
 
 Also, achieving proper email deliverability can be hard. We strongly recommend something like [Mandrill](http://mandrill.com), which solves all this for you with virtually no effort, and has a generous free plan that works fine for small forums.
 
-### Set your Terms of Service and User Content Licensing<p>
+### Set your Terms of Service and User Content Licensing
 
 Make sure you set your company name and domain variables for the [Terms of Service](/tos), which is a creative commons document.
 
@@ -131,7 +137,7 @@ You should know that pinning topics works a little differently in Discourse than
 
 ### Ruby and Rails Performance Tweaks<p>
 
-- Be sure you have at least 1 GB of memory for your Discourse server. You might be able to squeak by with less, but we don't recommend it, unless you are an expert.
+- Be sure you have at least 2 GB of memory for your Discourse server. You might be able to squeak by with less, but we don't recommend it, unless you are an expert.
 
 - We strongly advise setting `RUBY_GC_MALLOC_LIMIT` to something much higher than the default for optimal performance. See [this meta.discourse topic for more details][1]. 
 
