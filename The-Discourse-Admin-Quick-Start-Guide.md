@@ -78,7 +78,7 @@ Discourse currently does not support arbitrary file uploads, but this functional
 
 ### Test Email Sending
 
-Discourse relies heavily on emails to notify folks about conversations happening on the forum. Visit [the admin email logs](/admin/email_logs), then enter an email address in the "email address to test" field and click <kbd>send test email</kbd>. Did it work? Great! **Read this test email closely**, it has critical email deliverability tips. If you didn't get the test email, your users may not be getting any email notifications, either.
+Discourse relies heavily on emails to notify folks about conversations happening on the forum. Visit [the admin email logs](/admin/email/logs), then enter an email address in the "email address to test" field and click <kbd>send test email</kbd>. Did it work? Great! **Read this test email closely**, it has critical email deliverability tips. If you didn't get the test email, your users may not be getting any email notifications, either.
 
 Also, achieving proper email deliverability can be hard. We strongly recommend something like [Mandrill](http://mandrill.com), which solves all this for you with virtually no effort, and has a generous free plan that works fine for small forums.
 
@@ -96,7 +96,7 @@ You'll also need to make an important legal decision about the content users pos
 > - Author and the owner of this forum  
 > - Anybody
 
-Please see our [admin User Content Licensing](/admin/user-content-licensing) page for a brief form that will let you cut and paste your decision into section #3 of the [Terms of Service](/tos).
+Please see our [admin User Content Licensing](/admin/site_contents/tos_user_content_license) page for a brief form that will let you cut and paste your decision into section #3 of the [Terms of Service](/tos#3).
 
 ### Customize CSS / Header Logos<p>
 
