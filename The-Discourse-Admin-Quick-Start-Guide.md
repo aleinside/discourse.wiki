@@ -96,7 +96,7 @@ You'll also need to make an important legal decision about the content users pos
 > - Author and the owner of this forum  
 > - Anybody
 
-Please see our [admin User Content Licensing](http://meta.discourse.org/t/who-owns-the-content-you-post-on-a-forum-aka-user-content-licensing/4261) page for a brief form that will let you cut and paste your decision into section #3 of the [Terms of Service](http://meta.discourse.org/tos).
+Please see our [admin User Content Licensing](/admin/user-content-licensing) page for a brief form that will let you cut and paste your decision into section #3 of the [Terms of Service](/tos).
 
 ### Customize CSS / Header Logos<p>
 
