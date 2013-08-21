@@ -41,8 +41,6 @@ c. Installing Redis 2.6+
 
 ### Automated E-Mails: Sidekiq
 
-### XX: Clockwork
-
 ### YYY: ??
 
 ### ZZZ: ??
