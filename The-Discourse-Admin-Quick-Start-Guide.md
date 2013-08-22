@@ -74,7 +74,7 @@ Categories are the **colored labels** used to organize groups of topics in Disco
 
 Image uploads should work fine out of the box, stored locally, though you can configure it so that images users upload go to Amazon S3 by [following this howto.](http://meta.discourse.org/t/how-to-set-up-image-uploads-to-s3/7229?u=codinghorror).
 
-Discourse currently does not support arbitrary file uploads, but this functionality is planned.
+Attaching other file types is supported too, read [the announcement](http://meta.discourse.org/t/new-attachments/8609) for details.
 
 ### Test Email Sending
 
