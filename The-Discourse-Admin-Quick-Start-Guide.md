@@ -7,7 +7,7 @@ You can login via the blue "Log in" button in the upper-right hand corner of Dis
 Not an admin? If you used the [official install guide](https://github.com/discourse/discourse/blob/master/docs/INSTALL-ubuntu.md) you can use the following commands (taken from that guide) to elevate your account privileges:
 
     # Run these commands as the discourse user
-    cd ~/discourse
+    cd ~/discourse (or /var/www/discouse depending on where discourse is installed)
     RAILS_ENV=production bundle exec rails c
 
     # (in rails console)
