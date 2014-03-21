@@ -1,1 +1,2 @@
-[The Discourse Admin Quick Start Guide](https://github.com/discourse/discourse/wiki/The-Discourse-Admin-Quick-Start-Guide)
+ - [The Discourse Admin Quick Start Guide](https://github.com/discourse/discourse/wiki/The-Discourse-Admin-Quick-Start-Guide)
+ - [Basic Usage Guide](Basic-Usage-Guide)
