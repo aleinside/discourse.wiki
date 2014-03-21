@@ -24,6 +24,14 @@ A topic is displayed in a row on the list. Going from left to right, we have the
 
 Clicking on the title or post count will bring you to the **[last post that you read](#last-read-tracking)** in the topic. Clicking on the like count will take you to the **start of the topic in [summary mode](#summary-mode)**, if available. Clicking the topic start date will take you to the **start of the topic**, and clicking the last activity date will take you to the **end of the topic**.
 
+The other available topic lists are **Latest** (this will be the default once you achieve Trust Level 1), [New, and Unread](#new-and-unread-topics). 
+
+### New and Unread topics
+**New topics** are those that you have never read. By default, only topics created in the **last two days** will be considered New.
+
+There are two kinds of unread topics: those that you stopped reading, and those that have new posts.
+
+## Categories Page 
 ## Topic Page
 
 ### Last-read tracking
