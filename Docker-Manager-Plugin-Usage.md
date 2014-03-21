@@ -15,4 +15,5 @@ Looking at the page, you have:
 
 If the upgrade buttons do not appear, try refreshing.
 
+### Performing an upgrade
 To perform an upgrade, click on the upgrade button and scroll down to the Log. A log of the upgrade should appear, autoupdated as it happens. The last lines will be "Killing sidekiq" and "Restarting unicorn".
