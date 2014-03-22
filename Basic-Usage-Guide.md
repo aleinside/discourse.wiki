@@ -12,7 +12,7 @@ For information about the usage of plugins, see here:
 Plugin behavior will not be described here.
 
 ## Topic Lists
-There are several topic lists in Discourse. The first one you see as a new user will be the *Top* list.
+There are several topic lists in Discourse. The first one you see as a new user will be the *Top* list. It displays the 'best' posts from the past, by totaling up the topics' posts, likes, and views.
 ![Screenshot of Top page](http://i.imgur.com/7Qolwkl.png)
 
 There are several things on this page. On the first row, we have the **Category filter**, **Nav menu items**, and the **Create Topic** button.
@@ -31,16 +31,52 @@ The other available topic lists are **Latest** (this will be the default once yo
 
 There are two kinds of unread topics: those that you stopped reading, and those that have new posts.
 
-## Categories Page 
+### Nav menu
+The nav menu is displayed near the top of the topic lists:
+
+(screenshot)
+
+The available tabs are Latest, New, Unread, Starred, Categories, Top, Read, and Posted. Not all of these will be shown, but they are still accessible.
+
+ - **Latest**: All topics, in order of last activity.
+ - **New**: Here, only topics considered [new](#new-and-unread-topics) will be listed. (Logged-in only)
+ - **Unread**: Here, only topics considered [unread](#new-and-unread-topics) will be listed.  (Logged-in only)
+ - **Starred**: Only topics that you have starred will be listed.  (Logged-in only)
+ - **Read**: Topics in the order that you last read them.  (Logged-in only)
+ - **Posted**: Topics in the order they were first posted. (BROKEN)
+ - **[Categories](#categories)**: Overview of the categories in the forum.
+ - **Top**: The most active topics in the last day, week, month, and year.
+
+The leftmost item in the nav menu is the **default tab**, and it's what you see when you click the Discourse logo or a category badge. By default, this is the Latest tab.
+
+## Categories
+Every topic has a **category**. Discourse, unlike older forums, encourages mostly flat categorization: there is only one subcategory level available, and all the topics go on the same list.
+
+### Categories page
+The categories page gives you an overview of all the categories on the forum.
+
+(screenshot)
+
+Here we see that an entry in the categories page consists of the **category badge**, its **definition**, the badges of its **subcategories**, the avatars of repeat **participants**, a selection of recent **topics**, and the **rate of new posts and topics**.
+
 ## Topic Page
 
 ### Last-read tracking
 
 ### Summary Mode
 
-## Profile Page
-
 ## Writing posts
-### Creating a topic
 ### Writing a reply
+
+### Editing your posts
+
+### Deleting your posts
+
+### Creating a topic
+To create a topic, click on `+ Create Topic` in the upper-right of any topic list. If the topic list is filtered by a category, that category will be pre-filled for you.
+
+Choose a good topic title and start writing in the composer.
+
 ### Reply as new topic
+
+## Profile Page
