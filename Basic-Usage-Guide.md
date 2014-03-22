@@ -33,8 +33,8 @@ Topics considered New to you look like this: (screenshot)
 
 There are two kinds of unread topics: those that you stopped reading, and those that have new posts.
 
-Topics you stopped reading look like this: ![gray bubble on end of topic title](http://i.imgur.com/vUzIhMT.png)
-Topics that have new posts look like this: ![blue bubble on end of topic title](http://i.imgur.com/vUzIhMT.png)
+Topics you stopped reading look like this: ![gray bubble on end of topic title](http://i.imgur.com/vUzIhMT.png)  
+Topics that have new posts look like this: ![blue bubble on end of topic title](http://i.imgur.com/s1pwh4P.png)
 
 ### Nav menu
 The nav menu is displayed near the top of the topic lists:
