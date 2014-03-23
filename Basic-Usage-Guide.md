@@ -4,7 +4,7 @@ This page covers basic usage of Discourse. Note that the interface may look diff
 
 For information about the usage of plugins, see here:
 
- - [Poll plugin usage](Poll-Plugin-Usage) [not written]
+ - [Poll plugin usage](Poll-Plugin-Usage)
  - [Spoiler plugin usage](Spoiler-Plugin-Usage) [not written]
  - [Emoji plugin usage](Emoji-Plugin-Usage) [not written]
  - [Docker plugin usage](Docker-Manager-Plugin-Usage)
