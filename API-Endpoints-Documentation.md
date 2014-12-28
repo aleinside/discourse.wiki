@@ -6,22 +6,23 @@ See also:
  - SSO protocol documentation: https://meta.discourse.org/t/official-single-sign-on-for-discourse/13045
 
 
-## /srv/status
+## Miscellany
+### /srv/status
 **Parameters**: None  
 **Response**:
  - Code 200, text `ok`: Forum is running
  - Code 500, text `shutting down`: The `/var/www/discourse/tmp/restart` file was touched, and the web process that served your request is about to restart itself.
  - Any other response: Forum is not running
 
-## /error
+### /error
 **Parameters**: None  
 **Response**: Code 500, no content.
 
-## /site.json
+### /site.json
 **Parameters**: None  
 **Response**: JSON.
 TODO
 
-## /about.json
+### /about.json
 **Parameters**: None  
 **Response**: JSON data for the `/about` page.
