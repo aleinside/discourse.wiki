@@ -7,25 +7,21 @@ See also:
 
 
 ## /srv/status
-**Parameters**: None
-
+**Parameters**: None  
 **Response**:
  - Code 200, text `ok`: Forum is running
  - Code 500, text `shutting down`: The `/var/www/discourse/tmp/restart` file was touched, and the web process that served your request is about to restart itself.
  - Any other response: Forum is not running
 
 ## /error
-**Parameters**: None
-
+**Parameters**: None  
 **Response**: Code 500, no content.
 
 ## /site.json
-**Parameters**: None
-
+**Parameters**: None  
 **Response**: JSON.
 TODO
 
 ## /about.json
-**Parameters**: None
-
+**Parameters**: None  
 **Response**: JSON data for the `/about` page.
