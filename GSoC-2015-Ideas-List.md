@@ -4,10 +4,12 @@ Discourse will be applying for the [Google Summer of Code](https://www.google-me
 
 ### Important Reading for Prospective Student Applicants
 
-- [Discourse Application Guide for GSoC 2015](https://github.com/discourse/discourse/wiki/GSoC-Application-Guide)
-- [How to contribute code to Discourse](https://github.com/discourse/discourse/blob/master/CONTRIBUTING.md)
-- [Discourse as your first Rails app](http://blog.discourse.org/2013/04/discourse-as-your-first-rails-app/)
-- [Plugin Examples](https://meta.discourse.org/t/brand-new-plugin-interface/8793)
+- Keep reading this page to learn about our project ideas for this year.
+- Learn how to start coding for Discourse by reading our comprehensive [CONTRIBUTING](https://github.com/discourse/discourse/blob/master/CONTRIBUTING.md) guide.
+- Read the [Discourse Application Guide for GSoC 2015](https://github.com/discourse/discourse/wiki/GSoC-Application-Guide) today, to be ready when it's time to apply.
+- Read about learning [Discourse as your first Rails app](http://blog.discourse.org/2013/04/discourse-as-your-first-rails-app/).
+- See some [Plugin Examples](https://meta.discourse.org/t/brand-new-plugin-interface/8793) that will help you get ideas for how you might approach some of our projects this year.
+- Ask questions about developing in Discourse on [meta.discourse.org](https://meta.discourse.org/), our project discussion site. Spend time browsing the content there, [especially the "dev" category](https://meta.discourse.org/c/dev).
 
 # GSoC Project Ideas & Mentors
 
