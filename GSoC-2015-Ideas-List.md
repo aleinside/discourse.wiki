@@ -87,7 +87,7 @@ This does make it somewhat ambiguous what happens when 3 different replies "dire
 
 *Further Reading:*
 
-- Add a “merge multiple responses” admin post selection action
+- https://meta.discourse.org/t/add-a-merge-multiple-responses-admin-post-selection-action/14904
 
 
 ## Improved group members management
@@ -110,3 +110,8 @@ The idea is to separate the save-button from the user-management. I'd suggest sp
 
 <img src="https://meta.discourse.org/uploads/default/32187/b00914637ce410e3.png" width="690" height="419"> 
 
+*Mentors:* tba
+
+*Further Reading:*
+
+- https://meta.discourse.org/t/improved-group-members-management/16768
