@@ -74,3 +74,39 @@ Warning: @eviltrout said this feature might be hard since the posts you're selec
 *Further Reading:*
 
 - https://meta.discourse.org/t/add-select-below-and-select-above-admin-post-selection-action/14905
+
+## Add a “merge multiple responses” admin post selection action
+
+For users that insist on posting multiple sequential replies, especially short ones, it would be nice to have a "merge posts" option appear when you use the admin wrench to begin selecting posts in a topic, and then **select a few posts by the same user in sequence:**
+
+<img src="https://meta.discourse.org/uploads/default/4486/e3d0c0623aa26c93.png" width="690" height="330"> 
+
+This does make it somewhat ambiguous what happens when 3 different replies "directed" at 3 different users are combined. Not sure exactly how to handle that, but for now I would just remove any explicit replies as part of the combining and come up with some kind of improvement later.
+
+*Mentors:* tba
+
+*Further Reading:*
+
+- Add a “merge multiple responses” admin post selection action
+
+
+## Improved group members management
+
+Following up on the [bug that our Admin UI only shows up to 201 members for groups](https://meta.discourse.org/t/group-seems-to-have-a-limit-of-201-members/11366), I'd like to propose the following changes to Group-Admin interface.
+
+### allow group editing on user
+
+First, allow direct editing of Groups on User-Admin-Interface (seriously, how is that still missing?):
+
+<img src="https://meta.discourse.org/uploads/default/32092/6632fcbc84c7f74b.png" width="690" height="343"> 
+
+Replacing the "primary group" feature with the select2-autosuggest for existing groups. I am still unsure about whether or not show the trust groups here, too (as they are not actually editable). And move the primary selection as a two-click select over the pre-selected groups in the into the controls area:  
+
+<img src="https://meta.discourse.org/uploads/default/32091/3631f4bf5800b097.png" width="690" height="311">
+
+### 2. Change of User-Management-Layout within Group
+
+The idea is to separate the save-button from the user-management. I'd suggest splitting the screen into half, making the top part about the group settings and the second half the list of the users – working as an endless-scrolling list similar to the admin-user-list. Like this:
+
+<img src="/uploads/default/32187/b00914637ce410e3.png" width="690" height="419"> 
+
