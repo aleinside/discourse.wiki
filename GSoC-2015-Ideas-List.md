@@ -108,5 +108,5 @@ Replacing the "primary group" feature with the select2-autosuggest for existing 
 
 The idea is to separate the save-button from the user-management. I'd suggest splitting the screen into half, making the top part about the group settings and the second half the list of the users – working as an endless-scrolling list similar to the admin-user-list. Like this:
 
-<img src="/uploads/default/32187/b00914637ce410e3.png" width="690" height="419"> 
+<img src="https://meta.discourse.org/uploads/default/32187/b00914637ce410e3.png" width="690" height="419"> 
 
