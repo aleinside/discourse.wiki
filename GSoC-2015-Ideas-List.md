@@ -1,3 +1,13 @@
+# Introduction
+
+Discourse will be applying for the [Google Summer of Code](https://www.google-melange.com/gsoc/homepage/google/gsoc2015) event this year.
+
+### Important Reading for Prospective Student Applicants
+
+- Discourse Application Guide for GSoC 2015
+- [Discourse as your first Rails app](http://blog.discourse.org/2013/04/discourse-as-your-first-rails-app/)
+- [Plugin Examples](https://meta.discourse.org/t/brand-new-plugin-interface/8793)
+
 ## Discourse Chat Application
 
 Basic requirements:
