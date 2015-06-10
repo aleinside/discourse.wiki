@@ -1,3 +1,10 @@
+## Documentation Deprecated
+**This feature has been changed in v1.3.** For updated information, see [Creating a Poll in v1.3](Creating-a-Poll-in-v1.3) and <https://meta.discourse.org/t/a-better-poll-feature/28008>.
+
+
+***
+
+
 The poll plugin allows you to create topics with polls in them.
 
 ## Setting up a poll
