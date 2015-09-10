@@ -71,11 +71,11 @@ In addition to following a single topic, it's also possible to get notifications
 
 To set it up, just click on the top left circle button of a category page for options.
 
-![following category](http://imgur.com/dlOoxT1)
+![following category](http://imgur.com/dlOoxT1.png)
 
 The options are pretty much the same as for topics:
 
-![options following category](http://imgur.com/xK3IvhB)
+![options following category](http://imgur.com/xK3IvhB.png)
 
 P.S.: This won't follow sub categories!
 
