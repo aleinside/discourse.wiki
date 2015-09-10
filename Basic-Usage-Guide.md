@@ -62,9 +62,22 @@ Every topic has a **category**. Discourse, unlike older forums, encourages mostl
 ### Categories page
 The categories page gives you an overview of all the categories on the forum.
 
-(screenshot)
+![list of categories](http://i.imgur.com/hqRIkph.png)
 
 Here we see that an entry in the categories page consists of the **category badge**, its **definition**, the badges of its **subcategories**, the avatars of repeat **participants**, a selection of recent **topics**, and the **rate of new posts and topics**.
+
+### Category Notifications
+In addition to following a single topic, it's also possible to get notifications for all topics in a category, per default.
+
+To set it up, just click on the top left circle button of a category page for options.
+
+![following category](http://imgur.com/dlOoxT1)
+
+The options are pretty much the same as for topics:
+
+![options following category](http://imgur.com/xK3IvhB)
+
+P.S.: This won't follow sub categories!
 
 ## Topic Page
 
