@@ -2,7 +2,7 @@ The poll plugin allows you to create topics with polls in them. For information 
 
 ## Setting up a poll in v1.3
 
-Once you've entered your title, all you need to do is wrap a list with `[poll][/poll]` in your post. Nothing else is needed, not even a special hint in the title like in v1.2 or earlier. Polls can be added to any post within a topic, and you can add multiple polls to your post. See <https://meta.discourse.org/t/a-better-poll-feature/28008> for further information.
+Once you've entered your title, all you need to do is wrap a list with `[poll][/poll]` in your post. Nothing else is needed, not even a special hint in the title like in v1.2 or earlier. Polls can be added to any post within a topic, and you can add multiple polls to your post. See <http://blog.discourse.org/2015/08/improved-polls-in-discourse/> for further information.
 
 Here is a short example for a singular poll in a post:
 
