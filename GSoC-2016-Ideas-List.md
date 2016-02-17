@@ -8,10 +8,10 @@ Discourse is a from-scratch reboot, an attempt to reimagine what a modern, susta
 
 - Keep reading this page to learn about our project ideas for this year.
 - Learn how to start coding for Discourse by reading our comprehensive [contributors guide](https://meta.discourse.org/t/discourse-development-contribution-guidelines/3823).
-- **Read the [Discourse Application Guide for GSoC 2016](https://github.com/discourse/discourse/wiki/GSoC-Application-Guide) today, and be ready when it's time to apply.**
-- Read about learning [Discourse as your first Rails app](http://blog.discourse.org/2013/04/discourse-as-your-first-rails-app/).
-- See some [Plugin Examples](https://meta.discourse.org/t/brand-new-plugin-interface/8793) that will help you get ideas for how you might approach some of our projects this year.
-- Ask questions about developing in Discourse on [meta.discourse.org](https://meta.discourse.org/), our project discussion site. Spend time browsing the content there, [especially the "dev" category](https://meta.discourse.org/c/dev).
+- **Read the [Discourse Application Guide for GSoC](https://github.com/discourse/discourse/wiki/GSoC-Application-Guide) today, and be ready when it's time to apply.**
+- Read [Discourse as your first Rails app](http://blog.discourse.org/2013/04/discourse-as-your-first-rails-app/).
+- Try to complete the [Beginner's Guide to Creating Discourse Plugins](https://meta.discourse.org/t/beginners-guide-to-creating-discourse-plugins/30515).
+- Ask questions about developing for Discourse on [meta.discourse.org](https://meta.discourse.org/), our project discussion site. Spend time browsing the content there, [especially the "dev" category](https://meta.discourse.org/c/dev).
 
 # GSoC Project Ideas & Mentors
 
