@@ -80,6 +80,7 @@ See who - apart from yourself - is using the "Reply" dialog box to write a reply
 - Check for continued activity.
 
 **Mockup:**
+
 <img src="https://meta-s3-cdn.global.ssl.fastly.net/original/3X/f/d/fd72affa45a11070c48ce6707ef90ff10a0a86db.PNG" width="600" height="">
 
 #### Further Reading
@@ -87,49 +88,116 @@ See who - apart from yourself - is using the "Reply" dialog box to write a reply
 - https://meta.discourse.org/t/see-who-all-are-writing-replies-to-a-topic/38884/ (unofficial feature discussion)
 - https://meta.discourse.org/t/presence-features-for-forums/12 (possible stretch goals)
 
+## Convert GIFs to MP4/WebP
 
-## Improve post selection moderator tool
+GIFs can be extremely bandwidth intensive. This could be mitigated by building a lightweight service that converts GIFs to the .mp4 or .webp (for supported browsers) format.
 
-It happens a lot that when splitting topics, you more-or-less need to select *all* posts downstream of a certain post to get a proper split. 
+#### Specs
 
-This is a pain in the ass in the current admin interface:
-
-- you have to manually walk down all the posts and click them, though "select+replies" helps a bit.
-- the selection UI is *crazy* slow for reasons I don't fully understand. Like absurdly slow, 1 second wait after each click.
-
-So I suggest we add an "above" and "below" button after "select" to make it easier to select all the posts above or below a certain point in the topic stream:
-
-<img src="https://meta.discourse.org/uploads/default/4489/9f2af213545faff0.png" width="690" height="89"> 
-
-Warning: @eviltrout said this feature might be hard since the posts you're selecting may not be loaded in the stream.
-
-*Mentors:* tba
-
-*Further Reading:*
-
-- https://meta.discourse.org/t/add-select-below-and-select-above-admin-post-selection-action/14905
-
-## Add a “merge multiple responses” admin post selection action
-
-For users that insist on posting multiple sequential replies, especially short ones, it would be nice to have a "merge posts" option appear when you use the admin wrench to begin selecting posts in a topic, and then **select a few posts by the same user in sequence:**
-
-This does make it somewhat ambiguous what happens when 3 different replies "directed" at 3 different users are combined. Not sure exactly how to handle that, but for now I would just remove any explicit replies as part of the combining and come up with some kind of improvement later.
-
-*Mentors:* tba
-
-*Further Reading:*
-
-- https://meta.discourse.org/t/add-a-merge-multiple-responses-admin-post-selection-action/14904
-
-
-## Shared plugin interface for chatrooms
-
-_WIP_
-
-Ideally we'd have a set of plugins for various chatrooms, like `discourse-hipchat`, `discourse-slack`, etc, that would all expose the same event system.
-
-Then we could do code like `DiscourseEvent.trigger(:notify_chat, "some chatroom text")` and have it work regardless of your chat software.
+- Grab all .gif links and process them.
+- Convert GIF to MP4
+- Put the MP4 file in front of the GIF in the rendered post.
 
 #### Further Reading
 
-- Interested in this idea? Start a topic about it on Meta to inquire further!
+- https://meta.discourse.org/t/plugin-idea-image-optimization-with-webp/36470/2?u=erlend_sh (unofficial feature discussion)
+- http://blog.imgur.com/2014/10/09/introducing-gifv/ (prior art)
+- http://cloudinary.com/blog/reduce_size_of_animated_gifs_automatically_convert_to_webm_and_mp4 (prior art)
+
+## Manually curated topic summaries
+
+Some topics, like a call-for-bug-reports or a new Howto, will receive a lot of replies that go stale shortly thereafter because the appropriate fixes/edits were applied as a response. When closing or marking as solved doesn't make sense, **the best solution to date is to delete these replies**. Topic summaries offer a less destructive solution.
+
+#### Specs
+
+1. Click moderator wrench
+2. Click select posts and select the ones you want to show in the summary
+3. Click "Create Summary" 
+
+This forces a summarised view of this topic *by default*. You get pretty much the exact same effect as you get from deleting posts, except the "public record" of helpful replies is maintained.
+
+To view all replies, you simply click the "Show all posts" button.
+
+- Feature is only accessible to Trust Level N and above.
+- Enabled per-category
+
+#### Further Reading
+
+- https://meta.discourse.org/t/plugin-manually-curated-topic-summaries/39477 (spec)
+- https://meta.discourse.org/t/plugin-idea-thread-updates/7973 (related feature discussion)
+
+## Improving Discourse Translator++ Plugin
+
+#### Specs
+
+- Allow admin to set quota and disable translation once quota has been exceeded.
+- Google Translate Adapter
+- Disable translation for private messages
+- Make translations editable by mods
+- Detect language so that we don't show the translation button when it is the same locale.
+- `Translated from #{language}` should be localized too.
+- Address remaining errors in sidekiq
+
+#### Further Reading
+
+- https://meta.discourse.org/t/discourse-translator/32630 (plugin discussion)
+
+#### Improve Discourse Quick Messages Plugin
+
+#### Specs
+
+## To do
+
+- Allow the user to have more than one quick message compose open at once.
+
+- Improve message previews in the messages menu:
+
+![image](https://cloud.githubusercontent.com/assets/5931623/13037631/52106a52-d353-11e5-85a3-f5b09e453357.png)
+
+- Improve minimized quick message compose by adding username(s) of participant(s):
+
+![image](https://cloud.githubusercontent.com/assets/5931623/13037637/6f71813a-d353-11e5-989d-61384e798078.png)
+
+- Add a "Mark All Read" button to the messages menu that marks all your messages read.
+
+- Improve the quick message compose experience so that:
+
+1. Text never overlaps with the buttons
+2. The compose window increases in size instead of being scrollable.
+3. A user can send a 'Like' as a response (perhaps).
+
+- Performance. Make the posting of messages even quicker.
+
+#### Further Reading
+
+- https://meta.discourse.org/t/quick-messages-plugin/39188 (plugin discussion)
+
+## Improve Top Ratings Plugin
+
+#### Specs
+
+1. Prevent a user from posting in a ratings topic more than once. Currently, users cannot rate in a ratings topic more than once.
+
+2. Created a sorted topic list (highest to lowest) of all topics within a ratings category or with the 'rating'. Perhaps use Bayseian estimation [as discussed in the code comments](https://github.com/angusmcleod/discourse-ratings/blob/master/plugin.rb#L40).
+
+3. Add translations for the ``category.for_ratings`` and ``composer.your_rating`` text.
+
+4. Allow the user to select the tag(s) they wish to use to designate ratings topics in the admin config.
+
+5. Allow the user to choose the number of total stars in a rating.
+
+6. Allow the user to change the rating item image (i.e. use something other than stars).
+
+#### Further Reading
+
+- https://meta.discourse.org/t/topic-ratings-plugin/39578 (plugin discussion)
+
+## Improve Babble (chat) Plugin
+
+#### Specs
+
+- Improve: Posting to chat currently counts as a user post, which appears in a user's /posts page, counts towards badges, etc., which is not the best.
+- Improve: Chat responsiveness could be improved.
+- Add: Pagination (likely load previous page)
+- Add: Editing a recent post of yours
+- Add: Allowing user to mute chat notifications
