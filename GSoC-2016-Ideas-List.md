@@ -201,3 +201,7 @@ To view all replies, you simply click the "Show all posts" button.
 - Add: Pagination (likely load previous page)
 - Add: Editing a recent post of yours
 - Add: Allowing user to mute chat notifications
+
+#### Further Reading
+
+- https://meta.discourse.org/t/babble-a-chat-plugin/31753 (plugin discussion)
