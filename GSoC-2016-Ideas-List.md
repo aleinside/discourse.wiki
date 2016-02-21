@@ -1,8 +1,6 @@
 # Introduction
 
-**Discourse will be applying for the [Google Summer of Code](https://summerofcode.withgoogle.com/) event this year.** We are a 100% open source discussion platform built for the next decade of the Internet. Our software works as a mailing list, a discussion forum, and a long-form chat room.
-
-Discourse is a from-scratch reboot, an attempt to reimagine what a modern, sustainable, fully open-source Internet discussion platform should be today – both from a technology standpoint and a sociology standpoint. Read more about our project at: http://www.discourse.org/
+Discourse is a 100% open source discussion platform built for the next decade of the Internet. Our software works as a mailing list, a discussion forum, and a long-form chat room. Read more about our project at: [meta.discourse.org](http://www.discourse.org/)
 
 **Important Reading for Prospective Student Applicants:**
 
