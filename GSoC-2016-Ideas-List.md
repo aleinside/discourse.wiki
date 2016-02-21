@@ -4,7 +4,7 @@
 
 Discourse is a from-scratch reboot, an attempt to reimagine what a modern, sustainable, fully open-source Internet discussion platform should be today – both from a technology standpoint and a sociology standpoint. Read more about our project at: http://www.discourse.org/
 
-### Important Reading for Prospective Student Applicants
+**Important Reading for Prospective Student Applicants:**
 
 - Keep reading this page to learn about our project ideas for this year.
 - Learn how to start coding for Discourse by reading our comprehensive [contributors guide](https://meta.discourse.org/t/discourse-development-contribution-guidelines/3823).
