@@ -64,30 +64,31 @@ A simple way for moderators to insert pre-written responses to common inquiries.
 
 **Reference pic from GitHub canned responses:**
 
-![https://meta-s3-cdn.global.ssl.fastly.net/original/3X/9/2/921138cde26ef1f7b52d78e56198d67fca13fc76.png](https://meta-s3-cdn.global.ssl.fastly.net/original/3X/9/2/921138cde26ef1f7b52d78e56198d67fca13fc76.png)
+<img src="https://meta-s3-cdn.global.ssl.fastly.net/original/3X/9/2/921138cde26ef1f7b52d78e56198d67fca13fc76.png" width="600" height="">
 
 #### Further Reading
 
 - https://meta.discourse.org/t/canned-responses-to-help-moderators-encourage-civilized-discourse/16680 (unofficial feature discussion)
 - https://github.com/pfaffman/discourse-plugin-template-manager (an earlier first-attempt)
 
-## Birthday Flair
+## See who's writing
 
-One feature that might be fun as a plugin (can't see this as core) -- **when it is your birthday, show a cake Emoji next to your name**.
+See who - apart from yourself - is using the "Reply" dialog box to write a reply to a particular topic. Targeted primarily at private group messages.
 
-<img src="https://meta.discourse.org/uploads/default/38347/6f4d00be1bf212d2.png" width="343" height="96"> 
+#### Specs
 
-Reddit does something like this ["cakeday"](http://www.reddit.com/r/help/wiki/faq#wiki_when_is_my_cake_day.3F_.28reddit_birthday.29) and it's fun. But we could use two possible dates:
+- When writing a reply, list other users currently writing a reply, if any.
+- At more than 2 simultaneous users it should say "several people" instead of listing names.
+- Check for continued activity.
 
-1. the day you joined that Discourse (default)
+**Mockup:**
+<img src="https://meta-s3-cdn.global.ssl.fastly.net/original/3X/f/d/fd72affa45a11070c48ce6707ef90ff10a0a86db.PNG" width="600" height="">
 
-2. your *actual* birthday, as entered in a custom birthday field in user profile, since we don't -- and have no plans to -- have this field by default
+#### Further Reading
 
-*Mentors:* tba
+- https://meta.discourse.org/t/see-who-all-are-writing-replies-to-a-topic/38884/ (unofficial feature discussion)
+- https://meta.discourse.org/t/presence-features-for-forums/12 (possible stretch goals)
 
-*Further Reading:*
-
-- https://meta.discourse.org/t/you-say-its-your-birthday/24594
 
 ## Improve post selection moderator tool
 
@@ -114,8 +115,6 @@ Warning: @eviltrout said this feature might be hard since the posts you're selec
 
 For users that insist on posting multiple sequential replies, especially short ones, it would be nice to have a "merge posts" option appear when you use the admin wrench to begin selecting posts in a topic, and then **select a few posts by the same user in sequence:**
 
-<img src="https://meta.discourse.org/uploads/default/4486/e3d0c0623aa26c93.png" width="690" height="330"> 
-
 This does make it somewhat ambiguous what happens when 3 different replies "directed" at 3 different users are combined. Not sure exactly how to handle that, but for now I would just remove any explicit replies as part of the combining and come up with some kind of improvement later.
 
 *Mentors:* tba
@@ -125,28 +124,14 @@ This does make it somewhat ambiguous what happens when 3 different replies "dire
 - https://meta.discourse.org/t/add-a-merge-multiple-responses-admin-post-selection-action/14904
 
 
-## Improved group members management
+## Shared plugin interface for chatrooms
 
-Following up on the [bug that our Admin UI only shows up to 201 members for groups](https://meta.discourse.org/t/group-seems-to-have-a-limit-of-201-members/11366), I'd like to propose the following changes to Group-Admin interface.
+_WIP_
 
-#### allow group editing on user
+Ideally we'd have a set of plugins for various chatrooms, like `discourse-hipchat`, `discourse-slack`, etc, that would all expose the same event system.
 
-First, allow direct editing of Groups on User-Admin-Interface (seriously, how is that still missing?):
+Then we could do code like `DiscourseEvent.trigger(:notify_chat, "some chatroom text")` and have it work regardless of your chat software.
 
-<img src="https://meta.discourse.org/uploads/default/32092/6632fcbc84c7f74b.png" width="690" height="343"> 
+#### Further Reading
 
-Replacing the "primary group" feature with the select2-autosuggest for existing groups. I am still unsure about whether or not show the trust groups here, too (as they are not actually editable). And move the primary selection as a two-click select over the pre-selected groups in the into the controls area:  
-
-<img src="https://meta.discourse.org/uploads/default/32091/3631f4bf5800b097.png" width="690" height="311">
-
-#### 2. Change of User-Management-Layout within Group
-
-The idea is to separate the save-button from the user-management. I'd suggest splitting the screen into half, making the top part about the group settings and the second half the list of the users – working as an endless-scrolling list similar to the admin-user-list. Like this:
-
-<img src="https://meta.discourse.org/uploads/default/32187/b00914637ce410e3.png" width="690" height="419"> 
-
-*Mentors:* tba
-
-*Further Reading:*
-
-- https://meta.discourse.org/t/improved-group-members-management/16768
+- Interested in this idea? Start a topic about it on Meta to inquire further!
