@@ -13,33 +13,63 @@ Discourse is a from-scratch reboot, an attempt to reimagine what a modern, susta
 - Try to complete the [Beginner's Guide to Creating Discourse Plugins](https://meta.discourse.org/t/beginners-guide-to-creating-discourse-plugins/30515).
 - Ask questions about developing for Discourse on [meta.discourse.org](https://meta.discourse.org/), our project discussion site. Spend time browsing the content there, [especially the "dev" category](https://meta.discourse.org/c/dev).
 
-# GSoC Project Ideas & Mentors
+# GSoC Project Ideas
 
-## Discourse Chat Application
+## Webhook for Discourse events
 
-Basic requirements:
+A publish/subscribe mechanism, where Discourse publishes events like `topic/post create, close, archive` etc. Pluggable hooks can subscribe to these events.
 
-- a clearly visible online status for users
-- answers should appear on others' view as soon as they are posted
-- If possible we should see whenever a user is typing an answer
-- Chatrooms?
+#### Specs
 
-Implementation:
+And a horde of pluggable hooks can subscribe to these events and abide by the condition zero of WTFPL.
 
-1. Have a special attribute on categories that denotes it to be a "chat" category (advantage, you get all the security stuff totally for free)
-2. On chat categories only the system can create topics, system creates a new "chat log" topic once a day/week/on N messages.
-3. You build a new UI for these chat topics, and reuse the existing post creator etc for posting into it.
-4. If you need XMPP you build a bridge on the server and federate with it, creating posts on Discourse side and mapping users as needed. (people that do not need this can easily opt out)
-5. You add presence channels into message bus.
+1. A single page at "/admin/webhook" for admins to manage their webhooks
+2. Admins will need to provide a Payload URL which the webhook service will POST the event payload to.
+3. Webhook will POST all events to the Payload URL by default. We should allow admins to select individual events which they require.
+4. A Webhook can be activated and deactivated.
+5. Logs of the POST request as well as the response should be kept and made visible for admins.
 
-This design reuses Discourse's existing infrastructure nicely, you get security, long polling, search and so on without needing to reinvent or create complicated hooks into the system.
+**Events:**
 
-*Mentors:* tba
+`user_{registered,activated}`
+`topic_created`
+`reply_posted`
+`post_liked`
+`flag_raised`
+`message_sent`
+`topic_{pinned`
+`unpinned`
+`archived`
+`closed`
+`invisible-d}`
+`auto_close_set`
+`trust_level_changed`
 
-*Further Reading*
+#### Further Reading
 
-- https://meta.discourse.org/t/using-discourse-as-a-chat-application/3436
-- https://meta.discourse.org/t/chat-plugin-features/24437
+- https://meta.discourse.org/t/webhook-for-discourse-events/39808 (spec discussion)
+- https://meta.discourse.org/t/event-hooks-for-discourse/8296 (unofficial feature discussion)
+- https://github.com/loomio/loomio_webhooks (reference implementation)
+
+## Canned Replies
+
+A simple way for moderators to insert pre-written responses to common inquiries. Reduces repetitive actions, especially in support-centric communities.
+
+#### Specs
+
+- Add a button & UX for message insertion (see [Poll UI Plugin](https://meta.discourse.org/t/poll-ui-adding-polls-through-a-ui-in-the-composer-window/35133))
+- Backend interface for canned messages. (see /admin/customize/email_templates)
+- Activated per-category.
+- Must work on mobile.
+
+**Reference pic from GitHub canned responses:**
+
+![https://meta-s3-cdn.global.ssl.fastly.net/original/3X/9/2/921138cde26ef1f7b52d78e56198d67fca13fc76.png](https://meta-s3-cdn.global.ssl.fastly.net/original/3X/9/2/921138cde26ef1f7b52d78e56198d67fca13fc76.png)
+
+#### Further Reading
+
+- https://meta.discourse.org/t/canned-responses-to-help-moderators-encourage-civilized-discourse/16680 (unofficial feature discussion)
+- https://github.com/pfaffman/discourse-plugin-template-manager (an earlier first-attempt)
 
 ## Birthday Flair
 
