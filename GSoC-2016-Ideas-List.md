@@ -162,9 +162,9 @@ To view all replies, you simply click the "Show all posts" button.
 
 - Improve the quick message compose experience so that:
 
-1. Text never overlaps with the buttons
-2. The compose window increases in size instead of being scrollable.
-3. A user can send a 'Like' as a response (perhaps).
+ 1. Text never overlaps with the buttons
+ 2. The compose window increases in size instead of being scrollable.
+ 3. A user can send a 'Like' as a response (perhaps).
 
 - Performance. Make the posting of messages even quicker.
 
