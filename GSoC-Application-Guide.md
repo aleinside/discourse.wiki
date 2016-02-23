@@ -32,7 +32,7 @@ Send your application starting March 14, 2016. Before you apply, review the foll
 
 *   **Skype ID or GTalk/Jabber:** _SkypeID or [name@gmail.com](mailto:name@gmail.com) (for IM and voice chats)._
 *   **Personal Website:** _[http://yourdomain.tld](http://yourdomain.tld/ "http://yourdomain.tld") (if applicable)_
-*   **Phone number:** _For emergencies only. __If all contact methods fail because you are in an internet-free zone at some point, we can try your phone. Enter your phone number (with country code) here._
+*   **Phone number (incl. country code):** _For emergencies only._ If all other contact methods fail at a critical time, we can try your phone.
 
 # Application Template
 
