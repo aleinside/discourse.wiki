@@ -44,8 +44,8 @@ Give us the “[elevator pitch](http://en.wikipedia.org/wiki/Elevator_pitch "ele
 
 **Specs & Scope:**
 
-1. Provide a brief breakdown of the features that this project will add to Discourse (see the example specs in the Ideas List). Feel free to include some stretch goals, as long as they are clearly identified as such._
-2. Go into some detail on the scope of each listed feature. Which features do you expect will require the most and least amount of work?_
+1. Provide a brief breakdown of the features that this project will add to Discourse (see the example specs in the Ideas List). Feel free to include some stretch goals, as long as they are clearly identified as such.
+2. Go into some detail on the scope of each listed feature. Which features do you expect will require the most and least amount of work?
 
 **Anticipated challenges:**
 
