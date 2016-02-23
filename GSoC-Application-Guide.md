@@ -25,7 +25,7 @@ Send your application starting March 14, 2016. Before you apply, review the foll
 *   **Name:** _Your_Name_Here_
 *   **Nickname:** _@Your_Meta_Username_Here_
 *   **Email:** _[name@domain.com](mailto:name@domain.com)_
-*   **Country, language &amp; timezone:** _E.g. “Germany, German, GMT+1″_
+*   **Country &amp; timezone:** _E.g. “Germany, GMT+1″_
 *   **School Name &amp; Study:** _The name of your university and field of study._
 
 **Optional**
