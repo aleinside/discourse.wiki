@@ -1,6 +1,6 @@
 # How to Apply
 
-Send your application starting March 14, 2016. Before you apply, do the following:
+Send your application starting March 14, 2016. Before you apply, consider the following:
 
 *   **Can you join?** Check out [Google’s FAQ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) and see if you’re eligible for the GSoC. Also make careful note of the [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline) in your calendar.
 
