@@ -196,12 +196,13 @@ To view all replies, you simply click the "Show all posts" button.
 
 #### Specs
 
-- Improve: Posting to chat currently counts as a user post, which appears in a user's /posts page, counts towards badges, etc., which is not the best.
-- Improve: Chat responsiveness could be improved.
-- Add: Pagination (likely load previous page)
-- Add: Editing a recent post of yours
-- Add: Allowing user to mute chat notifications
+- Allow flagging / editing / deleting of post
+- Advanced add 'x is typing...'
+- Allow for file attachments
+- Send notification on at-mention 
+- Editing my last post 
 
 #### Further Reading
 
 - https://meta.discourse.org/t/babble-a-chat-plugin/31753 (plugin discussion)
+- https://github.com/gdpelican/babble/issues?q=is%3Aissue+is%3Aopen+label%3A%22GSoC+Friendly%22 (GSoC-friendly issues on GitHub)
