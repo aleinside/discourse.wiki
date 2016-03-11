@@ -4,7 +4,7 @@ Send your application starting March 14, 2016. Before you apply, review the foll
 
 *   **Can you join?** Check out [Google’s FAQ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) and see if you’re eligible for the GSoC. Also make careful note of the [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline) in your calendar.
 
-*   **Are you joining for the right reasons?** Read “[Reasons why you shouldn’t hack on open source projects](http://blog.codecombat.com/reasons-why-you-shouldnt-hack-on-open-source-projects)” carefully. If you’re not passionate about what we’re doing, the work will suffer.
+*   **Are you joining for the right reasons?** Read “[Reasons why you shouldn’t hack on open source projects](http://blog.codecombat.com/reasons-why-you-shouldnt-hack-on-open-source-projects)” AND "[The ideal GSoC applicant](http://blog.discourse.org/2016/03/the-ideal-gsoc-applicant/)" carefully. If you’re not passionate about what we’re doing, the work will suffer.
 
 *   **Let’s avoid rookie mistakes**. Read “[DOs and DON’Ts of GSoC (for students)](http://google-opensource.blogspot.no/2011/03/dos-and-donts-of-google-summer-of-code.html "DOs and DON")“.
 
