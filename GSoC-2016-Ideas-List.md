@@ -206,3 +206,11 @@ To view all replies, you simply click the "Show all posts" button.
 
 - https://meta.discourse.org/t/babble-a-chat-plugin/31753 (plugin discussion)
 - https://github.com/gdpelican/babble/issues?q=is%3Aissue+is%3Aopen+label%3A%22GSoC+Friendly%22 (GSoC-friendly issues on GitHub)
+
+## Topic list tabs for user-customizeable saved filters
+
+On some forums with a large variety of content, users will be most interested in topics that fall into a subset of the categories or tags available. When this becomes the rule, rather than the exception, forum admins can configure the home page to be the category listing rather than the /latest page. But then users must choose which door to go down - and they may be interested in seeing a listing from multiple categories at once.
+
+#### Specs
+
+https://meta.discourse.org/t/topic-list-tabs-for-user-customizeable-saved-filters/40953
