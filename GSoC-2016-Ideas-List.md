@@ -142,11 +142,11 @@ To view all replies, you simply click the "Show all posts" button.
 
 - https://meta.discourse.org/t/discourse-translator/32630 (plugin discussion)
 
-#### Improve Discourse Quick Messages Plugin
+## Improve Discourse Quick Messages Plugin
 
 #### Specs
 
-## To do
+#### To do
 
 - Allow the user to have more than one quick message compose open at once.
 
