@@ -1,4 +1,4 @@
-**vb_forum**
+### vb_forum
 ```
 title
 description
@@ -6,7 +6,7 @@ displayorder
 parentid: -1 for root
 ```
 
-**vb_post**
+### vb_post
 ```
 postid
 threadid
@@ -17,7 +17,7 @@ dateline
 pagetext
 ```
 
-**vb_thread**
+###vb_thread
 ```
 threadid
 title
@@ -29,7 +29,7 @@ dateline
 visible
 ```
 
-**vb_user**
+###vb_user
 ```
 userid
 usergroupid
@@ -46,14 +46,14 @@ fbname
 fbaccesstoken
 ```
 
-**vb_userban**
+###vb_userban
 ```
 userid
 bandate
 liftdate
 ```
 
-**vb_usergroup**
+###vb_usergroup
 ```
 usergroupid
 title
@@ -62,7 +62,7 @@ usertitle
 (genericpermissions)
 ```
 
-**vb_usertitle**
+###vb_usertitle
 ```
 usertitleid
 title
